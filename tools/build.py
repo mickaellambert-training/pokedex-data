@@ -34,4 +34,4 @@ def named(items):
             for k, v in sorted(items.items(), key=lambda kv: kv[1]['id'])]
 
 for name, data in (('pokemons', pokemons), ('types', named(T)), ('abilities', named(A))):
-    json.dump(data, open(f'{name}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(data, open(f'{name}.json', 'w'), ensure_ascii=False, indent=2)
